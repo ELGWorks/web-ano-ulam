@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<circle cx="256" cy="256" r="248" fill="#1d3c8f"/>
+<circle cx="256" cy="256" r="212" fill="#fbfcfd" stroke="#cde23f" stroke-width="22"/>
+<g fill="#1d3c8f">
+<!-- kutsara -->
+<ellipse cx="322" cy="180" rx="48" ry="70"/>
+<rect x="308" y="236" width="28" height="172" rx="14"/>
+<!-- tinidor -->
+<path d="M142 118a10 10 0 0 1 20 0v82h18v-82a10 10 0 0 1 20 0v82h18v-82a10 10 0 0 1 20 0v100c0 30-20 46-34 50v126a14 14 0 0 1-28 0V268c-14-4-34-20-34-50z"/>
+</g>
+</svg>
