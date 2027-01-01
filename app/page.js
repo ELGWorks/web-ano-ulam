@@ -152,7 +152,7 @@ export default function Home() {
         <main className="hapag">
           <h2>Mga paborito hehe</h2>
           {paborito.size === 0 ? (
-            <p className="wala">Waley ka pang paborito, mima. Pindutin ang puso sa ulam na bet mo.</p>
+            <p className="wala">Waley ka pang paborito. Pindutin ang puso sa ulam na bet mo.</p>
           ) : (
             <ul className="listahan">
               {ULAM.filter((u) => paborito.has(u.id)).map((u) => <Plato key={u.id} ulam={u} bukas={() => buksan(u)} />)}
@@ -212,7 +212,7 @@ export default function Home() {
             </section>
             {kulang.length > 0 && (
               <section>
-                <h2>Ito na lang ang kulang, mima, para sa: <span className="tally">{kulang.length}</span></h2>
+                <h2>Ito na lang ang kulang para sa: <span className="tally">{kulang.length}</span></h2>
                 <ul className="listahan">
                   {kulang.map(({ ulam, wala }) => (
                     <Plato key={ulam.id} ulam={ulam} wala={wala} bukas={() => buksan(ulam)} />
@@ -335,7 +335,7 @@ function Resipe({ ulam, meron, bumalik, gulatin, uwi }) {
   return (
     <main className="resipe">
       <div className="itaas">
-        <button onClick={bumalik}>Balik, mima</button>
+        <button onClick={bumalik}>Balik</button>
         <button className="tatak" onClick={uwi}><img src="/logo.svg" alt="" width="32" height="32" />{PANGALAN_NG_SITE}</button>
         <button className="gulatin" onClick={gulatin}>Gulatin mo ako</button>
       </div>
@@ -371,7 +371,7 @@ function Resipe({ ulam, meron, bumalik, gulatin, uwi }) {
         </section>
         <section className="video">
           <h2>Hindi keri nang walang visuals? Heto video tuts, teh</h2>
-          <p className="paunawa"><b>Paunawa, mima:</b> kung susundan mo ang video, asahan mong may mga sangkap doon na wala sa listahan ng website na ’to. Puwede ring iba ang sukat at paraan.</p>
+          <p className="paunawa"><b>Paunawa:</b> kung susundan mo ang video, asahan mong may mga sangkap doon na wala sa listahan ng website na ’to. Puwede ring iba ang sukat at paraan.</p>
           {video ? (
             <>
               <iframe src={`https://www.youtube-nocookie.com/embed/${video}`} title={`Video kung paano lutuin ang ${ulam.pangalan}`}
