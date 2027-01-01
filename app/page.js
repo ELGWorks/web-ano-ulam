@@ -371,11 +371,12 @@ function Resipe({ ulam, meron, bumalik, gulatin, uwi }) {
         </section>
         <section className="video">
           <h2>Hindi keri nang walang visuals? Heto video tuts, teh</h2>
+          <p className="paunawa"><b>Paunawa, mima:</b> kung susundan mo ang video, asahan mong may mga sangkap doon na wala sa listahan ng website na ’to. Puwede ring iba ang sukat at paraan.</p>
           {video ? (
             <>
               <iframe src={`https://www.youtube-nocookie.com/embed/${video}`} title={`Video kung paano lutuin ang ${ulam.pangalan}`}
                 loading="lazy" referrerPolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowFullScreen />
-              <p className="detalye">Puwedeng iba nang konti ang sukat sa video. Ayaw mag-play? <a href={`https://www.youtube.com/watch?v=${video}`} target="_blank" rel="noreferrer">Buksan sa YouTube</a></p>
+              <p className="detalye">Ayaw mag-play? <a href={`https://www.youtube.com/watch?v=${video}`} target="_blank" rel="noreferrer">Buksan sa YouTube</a></p>
             </>
           ) : (
             <p>Waley pa kaming napiling video rito, ses. <a href={hanapSaYouTube} target="_blank" rel="noreferrer">Hanapin sa YouTube</a></p>
